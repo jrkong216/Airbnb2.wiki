@@ -1,6 +1,6 @@
-## AirBnb Store Shape:
+### AirBnb Store Shape:
 
-
+```js
 store = {
   session: {},
   spots: {
