@@ -8,4 +8,4 @@
 
 [AirBnb2 Home Page Live Site](https://authen-me-airbnb2.herokuapp.com/)
 
-[AirBnb2 Redux State Shape]
+[AirBnb2 Redux State Shape](https://github.com/jrkong216/Airbnb2/wiki/Redux-State-Shape)
